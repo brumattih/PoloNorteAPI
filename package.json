@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "jest",
-    "start": "nodemon -r dotenv/config server",
+    "start": "node init && nodemon -r dotenv/config server",
     "migration:create": "knex migrate:make",
     "migration:up": "knex migrate:latest",
     "migration:up:prod": "knex migrate:latest --env production",
@@ -23,7 +23,7 @@
     "body-parser": "^1.19.0",
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
-    "express": "^4.17.1",
+    "express": "^4.17.3",
     "jsonwebtoken": "^8.5.1",
     "knex": "^0.21.1",
     "moment": "^2.27.0",
