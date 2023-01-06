@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "test": "jest",
-    "start": "nodemon -r dotenv/config server",
+    "start": "node init && nodemon -r dotenv/config server",
     "migration:create": "knex migrate:make",
     "migration:up": "knex migrate:latest",
     "migration:up:prod": "knex migrate:latest --env production",
